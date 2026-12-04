@@ -9,7 +9,7 @@ This is where I post my experiments, the wins and the failures. Everything here 
 | Repo | What it is |
 |---|---|
 | [daily-funding-automation](https://github.com/jcaseydeans/daily-funding-automation) | Automated a daily payments funding sheet and bank upload files, with reconciliation checks. |
-| [ai-governance-home-lab](https://github.com/jcaseydeans/ai-governance-home-lab) | Governing a local AI model at a fictional payments company. |
+| [ai-governance-home-lab](https://github.com/jcaseydeans/ai-governance-home-lab) | Governing a local AI model at a fictional payments company. Lab 0 is done: local Llama 3.2, a pre-commit secret scan I tested both ways, and the bugs I found along the way. |
 | [sql-payments-compliance](https://github.com/jcaseydeans/sql-payments-compliance) | My SQL practice: payments and compliance reporting on a fictional SQLite database. |
 | [ransomware-tabletop-payments](https://github.com/jcaseydeans/ransomware-tabletop-payments) | A 90-minute ransomware tabletop exercise for a fictional payments company, built during the Simply Cyber GRC Analyst Master Class. |
 
@@ -17,7 +17,7 @@ This is where I post my experiments, the wins and the failures. Everything here 
 
 - Studying for the AIGP (AI governance) certification
 - Working through a self-paced SQL course
-- Running Llama 3.2 locally for the home lab
+- Lab 1 of my AI governance home lab: building an AI inventory for a fictional payments company
 
 ## Find me
 
